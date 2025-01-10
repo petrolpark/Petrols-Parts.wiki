@@ -7,3 +7,4 @@
 &nbsp;&nbsp;&nbsp;[1.0.3](https://github.com/petrolpark/Petrols-Parts/wiki/1.0.3)<br>
 &nbsp;&nbsp;&nbsp;[1.1.0](https://github.com/petrolpark/Petrols-Parts/wiki/1.1.0)<br>
 &nbsp;&nbsp;&nbsp;[1.1.1](https://github.com/petrolpark/Petrols-Parts/wiki/1.1.1)<br>
+&nbsp;&nbsp;&nbsp;[1.1.2](https://github.com/petrolpark/Petrols-Parts/wiki/1.1.2)<br>
