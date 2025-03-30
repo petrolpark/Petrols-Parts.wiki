@@ -14,3 +14,4 @@
 &nbsp;&nbsp;&nbsp;[1.1.6](https://github.com/petrolpark/Petrols-Parts/wiki/1.1.6)<br>
 &nbsp;&nbsp;&nbsp;[1.2.0](https://github.com/petrolpark/Petrols-Parts/wiki/1.2.0)<br>
 &nbsp;&nbsp;&nbsp;[1.2.1](https://github.com/petrolpark/Petrols-Parts/wiki/1.2.1)<br>
+&nbsp;&nbsp;&nbsp;[1.2.2](https://github.com/petrolpark/Petrols-Parts/wiki/1.2.2)<br>
